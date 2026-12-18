@@ -1,9 +1,9 @@
 # Chidi Memphis Ndego
 
-Data & ML Engineer (Lagos, Nigeria), applying to funded Canadian research graduate programmes (MASc / MSc / Direct-Entry PhD). [Portfolio](https://chidindego.github.io) · [LinkedIn](https://linkedin.com/in/chidindego)
+Data & ML Engineer. [Portfolio](https://chidindego.github.io) · [LinkedIn](https://linkedin.com/in/chidindego)
 
 - **Education:** First Class Honours B.Eng. in Petroleum Engineering, University of Benin (GPA: 4.63 / 5.00, 2013–2018).
-- **Work:** BI Engineer at The Weather Company, working with weather data, including radar, and large-scale analytics pipelines. Previously AI Engineer contractor at Turing (RLHF/LLM evaluation) and Lead Data Engineer at Ecosite.
+- **Work:** BI Engineer working with weather data, including radar, and large-scale analytics pipelines.
 - **Research interests:** Machine learning for weather and radar data; statistical signal processing and sensor analytics; time-series forecasting; data-centric ML systems.
 - [reddit-comments-classifier](https://github.com/ChidiNdego/reddit-comments-classifier) — Transformer fine-tuning (BERT/RoBERTa + Optuna + synthetic minority-class augmentation)
 - [final-year-project](https://github.com/ChidiNdego/final-year-project) — Oil and gas production time-series forecasting
